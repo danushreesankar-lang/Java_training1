@@ -1,0 +1,158 @@
+
+1.
+
+import java.util.Scanner;
+class prg1 {
+    public static void main(String[] args) {
+       Scanner sc=new Scanner(System.in);
+        
+        System.out.println("Enter No:");
+        int n=sc.nextInt();
+        int matrix[][]=new int[n][n];
+        int r,c,num=1,pp=1;
+
+      for(r=0;r<(n+1)/2;r++)
+            {
+      for(c=r;c<n-r;c++)
+                    {
+      matrix[r][c]=num++;
+                    }
+                
+                for(c=r+1;c<n-r;c++)
+                    {
+      matrix[c][n-r-1]=num++;
+                    }
+                
+                 for(c=n-r-2;c>=r;c--)
+                    {
+      matrix[n-r-1][c]=num++;
+                    }
+                
+                 for(c=n-r-2;c>r;c--)
+                    {
+      matrix[c][r]=num++;
+                    }
+     System.out.println("(0,0");          
+            }
+      for(int i=0;i<n;i++)
+            {
+      for(int j=0;j<n;j++)        
+          {
+              if(matrix[i][j]%11==0)
+              {
+                  pp++;
+         System.out.println("("+i+","+j+")");
+              }
+          }
+              }
+        System.out.println("total power points:"+pp);
+           for(int i=0;i<n;i++)
+            {
+      for(int j=0;j<n;j++)        
+          {
+     System.out.print(matrix[i][j]+"\t");
+          }
+        System.out.println("\n");         
+          }
+    }
+} output:
+Enter No:
+5
+(0,0
+(0,0
+(0,0
+(3,2)
+(4,2)
+total power points:3
+1	2	3	4	5	
+
+16	17	18	19	6	
+
+15	24	25	20	7	
+
+14	23	22	21	8	
+
+13	12	11	10	9	
+
+2.
+
+import java.util.Scanner; 
+class Main
+{
+public static void main(String args[])// Step 1
+{  
+Scanner sc=new Scanner(System.in);  
+
+String ename=" Danushree ";
+String company="Zoho";
+String email="danusankar@zoho.com";
+String password="java@123";
+String msg="Welcome to my imaginary world";
+String fileName="Life diary.pdf";
+System.out.println("Length of Name : "+ ename.length());
+System.out.println("Length of Name : "+ ename.trim().length());
+ename=ename.trim();
+System.out.println("Last char of Name : "+ ename.charAt(ename.length()-1)); //print last word
+System.out.println("Substring 1 : "+ email.substring(7));
+System.out.println("Substring 2 : "+ email.substring(7,11));//7 index,11 character
+System.out.println("Substring 3 : "+ email.substring(7,email.length()));
+System.out.println("Starts With? "+ msg.startsWith("We"));
+System.out.println("Ends With? "+ fileName.endsWith("pdf"));
+System.out.println("------String Comparison--------");
+System.out.println(password=="Java@123");
+System.out.println(password.equals("Java@123"));
+System.out.println(password.equals("java@123"));
+System.out.println(password.equalsIgnoreCase("java@123")); System.out.println(email.replace("zoho","gmail")); 
+String ipaddress="120.01.01.155";
+System.out.println(ipaddress.replace(".","-"));
+System.out.println(email.indexOf("@"));
+System.out.println(msg.lastIndexOf("o"));
+System.out.println(company.concat(" Pvt Ltd"));
+}
+}
+
+
+output:
+
+Length of Name : 11
+Length of Name : 9
+Last char of Name : e
+Substring 1 : kar@zoho.com
+Substring 2 : kar@
+Substring 3 : kar@zoho.com
+Starts With? true
+Ends With? true
+------String Comparison--------
+false
+false
+true
+true
+danusankar@gmail.com
+120-01-01-155
+10
+25
+Zoho Pvt Ltd
+
+3.
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner sc=new Scanner(System.in);
+        System.out.print("Enter a:");
+        String a=sc.next();
+
+         System.out.print("Enter b:");
+        String b=sc.next();
+
+        int Ans=Integer.parseInt(a)+Integer.parseInt(b);
+         System.out.println("Answer is: "+Ans);
+    }
+}
+
+
+output:
+
+Enter a:5
+Enter b:5
+Answer is: 10
