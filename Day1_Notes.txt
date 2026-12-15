@@ -1,0 +1,141 @@
+1 .swapping three numbers:
+
+import java.util.Scanner;
+
+public class SwapThreeNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a, b, c;
+
+        System.out.println("Enter three numbers:");
+        a = sc.nextInt();
+        b = sc.nextInt();
+        c = sc.nextInt();
+
+        // Swapping without extra variable
+        a = a + b + c;
+        b = a - (b + c);
+        c = a - (b + c);
+        a = a - (b + c);
+
+        System.out.println("After swapping:");
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+        System.out.println("c = " + c);
+
+        sc.close();
+    }
+}
+
+output:
+Enter three numbers:
+1 2 5
+After swapping:
+a = 5
+b = 1
+c = 2
+
+
+2 .reverse the numbers:
+
+import java.util.Scanner;
+
+public class ReverseNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n;
+
+        System.out.println("Enter a number:");
+        n = sc.nextInt();
+
+        System.out.println("Reverse of the number:");
+
+        while (n != 0) {
+            System.out.print(n % 10);
+            n = n / 10;
+        }
+
+        sc.close();
+    }
+}
+
+output:
+Enter a number:
+2345
+Reverse of the number:
+5432
+
+
+
+3 . temperature:
+
+import java.util.Scanner;
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Celsius:");
+        double celsius = sc.nextDouble();
+
+        double kelvin = celsius + 273.15;
+        double fahrenheit = (celsius * 1.80) + 32.00;
+
+        double[] ans = {kelvin, fahrenheit};
+
+        System.out.println(Arrays.toString(ans));
+
+        sc.close();
+    }
+}
+
+output:
+   Enter Celsius:
+     36.52
+[309.66999999999996, 97.736]
+
+
+
+
+
+
+4.
+leetcode Q 319:
+
+class Solution {
+    public int bulbSwitch(int n) {
+        return(int)Math.sqrt(n);
+    }
+}
+
+
+
+5. ascii
+
+class Main {
+    public static void main(String[] args) {
+        scanner sc*new scanner(system.in);
+        int no=sc.nextint();
+        if(n<10){
+        system.out.println("single digit");    
+        }
+        elseif(n>=10){
+          System.out.println("double digit");   
+        }
+        elseif(n>=100) { 
+        System.out.println("triple digit");
+        }
+        elseif(n>=1000){
+        System.out.println("four digit");   
+        }
+        else 
+        system.out.println("out of digit");
+    }
+}
+
+
+
