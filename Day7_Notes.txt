@@ -1,0 +1,197 @@
+
+Q:1
+
+import java.util.ArrayList;
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+        ArrayList Ist=new ArrayList();
+        System.out.println("Enter no:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+            {
+       System.out.println("Enter Elements"+i+":");         
+    Ist.add(sc.next());
+                
+                
+            }
+        for(Object o:Ist)
+      System.out.println(o.toString());       
+    }
+}
+
+
+output:
+
+Enter no:
+4
+Enter Elements1:
+a
+Enter Elements2:
+as
+Enter Elements3:
+asd
+Enter Elements4:
+asd
+a
+as
+asd
+asd
+
+
+
+
+
+Q:2
+
+
+import java.util.ArrayList;
+import java.util.Scanner;
+import java.util.List;
+class Main {
+    public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+        ArrayList <Integer> Ist=new ArrayList<>();
+        System.out.println("Enter no:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+            {
+       System.out.println("Enter Elements"+i+":");         
+    Ist.add(sc.nextInt());  
+            }
+      sc.nextInt();  
+ ArrayList <String> Ist1=new ArrayList<>();
+        System.out.println("Enter no:");
+    sc.nextInt(); 
+        
+        for(int i=1;i<=no;i++)
+            {
+       System.out.println("Enter Elements"+i+":");         
+    Ist1.add(sc.next());  
+            }
+        List obj=new ArrayList();
+        obj.add(Ist);
+           obj.add(Ist1);
+        
+        for(Object o:obj)
+            
+      System.out.println(o.toString());       
+    }
+}
+//to store multiple datatype in array
+
+
+
+output:
+Enter no:
+3
+Enter Elements1:
+12
+Enter Elements2:
+13
+Enter Elements3:
+12
+
+Q:3
+
+
+import java.util.ArrayList;
+import java.util.Scanner;
+import java.util.Collections;
+import java.util.Arrays;
+
+class Main{
+  public static void main(String args[])
+  {
+    Scanner sc=new Scanner(System.in);
+    String[] s={"danu","dhaya","varshini"};
+    ArrayList<String>Ist=new ArrayList<>(Arrays.asList(s));
+    Collections.sort(Ist);
+    System.out.println("List after Shuffle:"+Ist);
+    Collections.reverse(Ist);
+    System.out.println("List after Sort:"+Ist);
+    
+  }
+}
+
+
+output:
+List after Shuffle:[danu, dhaya, varshini]
+List after Sort:[varshini, dhaya, danu]
+
+
+
+
+Q:4 List<List<String>>
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+
+class Main{
+  public static void main(String args[])
+  {
+    Scanner sc=new Scanner(System.in);
+    List<String> csbs=new ArrayList<>();
+
+      csbs.add("apple");
+       csbs.add("apple1");
+       csbs.add("apple2");
+       csbs.add("apple3");
+       csbs.add("apple4");
+
+      List<String> ece=new ArrayList<>();
+
+     ece.add("grapes");
+     ece.add("grapes1");
+     ece.add("grapes2");
+     ece.add("grapes3");
+     ece.add("grapes4");
+    
+    System.out.println("csbs list:"+csbs);
+     System.out.println("ece list:"+ece);
+    List<List<String>> dept=new ArrayList<>();
+
+    dept.add(csbs);
+    dept.add(ece);
+    System.out.println("All List:"+dept);
+  }
+}
+
+output:
+
+csbs list:[apple, apple1, apple2, apple3, apple4]
+ece list:[grapes, grapes1, grapes2, grapes3, grapes4]
+All List:[[apple, apple1, apple2, apple3, apple4], [grapes, grapes1, grapes2, grapes3, grapes4]]
+
+Q:5
+
+
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Scanner;
+
+
+class Main{
+  public static void main(String args[])
+  {
+    Scanner sc=new Scanner(System.in);
+    LinkedList<String> ece=new LinkedList<>();   
+
+     ece.add("grapes");
+     ece.add("grapes1");
+     ece.add("grapes2");
+     ece.add("grapes3");
+     ece.add("grapes4");  
+  
+     System.out.println("ece list:"+ece);
+  }
+}
+
+
+output:
+ece list:[grapes, grapes1, grapes2, grapes3, grapes4]
