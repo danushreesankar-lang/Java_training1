@@ -1,0 +1,154 @@
+
+
+1.
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter a character:");
+        char ch = sc.next().charAt(0);
+
+        switch (ch) {
+            case 'a':
+            case 'e':
+            case 'i':
+            case 'o':
+            case 'u':
+            case 'A':
+            case 'E':
+            case 'I':
+            case 'O':
+            case 'U':
+                System.out.println(ch + " is a vowel");
+                break;
+
+            default:
+                System.out.println(ch + " is not a vowel");
+        }
+
+        sc.close();
+    }
+}
+
+
+2.
+
+class Main {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter month name:");
+        String month = sc.nextLine().toLowerCase();
+
+        switch (month) {
+            case "december":
+            case "january":
+                System.out.println("Winter");
+                break;
+            case "april":
+                System.out.println("Spring");
+                break;
+            case "june":
+                System.out.println("Summer");
+                break;
+            case "october":
+                System.out.println("Autumn");
+                break;
+
+            default:
+                System.out.println("Invalid month");
+        }
+
+        sc.close();
+    }
+}
+
+
+
+3.
+
+// Write and run Java online using this editor.
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter a :");
+        int a=sc.nextInt();
+        System.out.println("Enter b :");
+        int b=sc.nextInt();
+        System.out.println("Enter c :");
+        int c=sc.nextInt();
+        String ans=a>b?a>c?"a is big":"c is big":b>c?"b is big":"c is big";
+         System.out.println("answer:"+ans);
+    }
+    }
+
+
+
+
+4.
+// Write and run Java online using this editor.
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter no :");
+        int no =sc.nextInt();
+       for(int i=1;i<=no;i++)
+         system.out.print(i+ ",");
+    }
+    }
+
+
+
+5.
+tables:
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter no :");
+        int no =sc.nextInt();
+        system.out.println("Enter table :");
+        int table =sc.nextInt();
+       for(int i=1;i<=no;i++)
+         system.out.print(no + "x" +i+ "=" +(no*i));
+    }
+    }
+
+
+
+6.
+
+Armstrong number:
+
+import java.util.Scanner;
+class prg1 {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+        System.out.println("Enter no :");
+        int no=sc.nextInt();
+       int sum=0,a,m;
+        m=no;
+        while(no>=1){
+            a=no%10;
+            sum=sum+(a*a*a);
+            no=no/10;
+        }
+        if(sum==m)
+        {
+        System.out.println("Armstrong number");
+        }
+        else
+        {
+            System.out.println("not an Armstrong number");
+        }
+        
+    }
+}
