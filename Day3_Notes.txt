@@ -1,0 +1,327 @@
+
+
+1.
+
+/ Example of call by value
+
+class Swap
+{
+void method(int a,int b) // Parameterized method
+{
+int temp=a;
+a=b;
+b=temp;
+}
+}
+class Main1
+{
+public static void main(String args[]) // Entry point
+{
+Swap s=new Swap();
+int a=10;
+int b=5;
+s.method(a,b);
+System.out.println("a is : " + a);
+System.out.println("b is : " + b);
+}
+}
+
+
+
+2.
+
+pattern:1
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+            {
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(j+" ");            
+                    }
+     System.out.println();  
+            }
+    }
+}
+
+3.
+
+pattern:2
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+            {
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(i+" ");            
+                    }
+     System.out.println();  
+            }
+    }
+}
+
+
+4.
+pattern:3
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+            {
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print("* ");            
+                    }
+     System.out.println();  
+            }
+    }
+}
+
+5.
+
+pattern:4
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+        int a=1;
+        for(int i=1;i<=no;i++)
+            {
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(a+++" ");            
+                    }
+     System.out.println();  
+            }
+    }
+}
+
+
+6.
+
+patter:5
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+        for(int i=1;i<=no;i++)
+            {
+                for(int s=i;s<=no;s++)
+                    {
+                        System.out.print(" ");
+                    }
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(j+" ");            
+                    }
+     System.out.println();  
+            }
+    }
+}
+
+
+7.
+
+pattern:6
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+        for(int i=1;i<=no;i++)
+            {
+                for(int s=i;s<=no;s++)
+                    {
+                        System.out.print(" ");
+                    }
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(j+" ");            
+                    }
+     System.out.println();  
+      }
+  for(int i=no;i>=1;i--)
+            {
+                for(int s=i;s<=no;s++)
+                    {
+                        System.out.print(" ");
+                    }
+                for(int j=1;j<=i;j++)
+                    {
+              System.out.print(j+" ");            
+                    }
+     System.out.println();  
+      }}}
+
+
+
+8.
+
+pattern:9   :Hallow Pattern
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+         {
+         for(int j=1;j<=no;j++)
+         {
+       if(i==1|| j==1||i==no ||j==no)                 
+      System.out.print("* ");
+      else
+        System.out.print("  ");               
+          }
+     System.out.println();  
+            }
+    }
+}
+
+
+9.
+
+pattern X:
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++)
+         {
+         for(int j=1;j<=no;j++)
+         {
+          if(i==j||(i+j)==no+1)               
+
+                System.out.print("*  ");
+      else
+        System.out.print("   ");               
+          }
+     System.out.println();  
+            }
+    }
+}
+
+
+10.
+
+
+pattern:
+
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++) 
+         { 
+         int a=65;  
+         for(int j=1;j<=i;j++)
+         {
+        System.out.print((char)a+" ");    
+           a++;
+          }
+     System.out.println();  
+            }
+    }
+}
+--------
+pattern: a
+         b c
+         d e f 
+
+
+
+11.
+
+ import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+             char a='A';  
+        for(int i=1;i<=no;i++) 
+         {  
+         for(int j=1;j<=i;j++)
+         {
+        System.out.print((char)a+"  ");    
+         a++;
+          }
+     System.out.println();  
+            }
+    }
+}
+
+
+11.
+
+
+pattern:
+import java.util.Scanner;
+class prg1
+{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+         System.out.print("Enter No:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++) 
+         { 
+         int a=65;  
+         for(int j=1;j<=no;j++)
+         {
+        System.out.print((char)a+"  ");    
+      a++;
+          }
+     System.out.println();  
+            }
+    }
+}
+out:
+Enter No:4
+A  B  C  D  
+A  B  C  D  
+A  B  C  D  
+A  B  C  D  
