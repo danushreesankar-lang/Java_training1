@@ -1,0 +1,230 @@
+q:1  sum numbers
+
+
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        int Sum=0;
+     Scanner sc=new Scanner(System.in);
+
+         System.out.print(Integer.sum(1,1123456));
+    }
+}
+
+
+
+output:
+
+1123457
+
+
+
+q:2   to find max and min number
+
+
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        int Sum=0;
+     Scanner sc=new Scanner(System.in);
+
+    System.out.println(Integer.max(1,1123456));
+    System.out.println(Integer.min(1,1123456));
+        
+    }
+}
+
+
+output:
+
+1123456
+1
+
+
+q:3
+
+
+class Main {
+    public static void main(String[] args) {
+     
+        int arr[][][]={{
+                     {1*1,1*2,1*3},
+                     {2*1,2*2,2*3},
+                     {3*1,3*2,3*3},
+                     {4*1,4*2,4*3}
+                    },{
+                     {5*1,5*2,5*3},
+                     {6*1,6*2,6*3},
+                     {7*1,7*2,7*3},
+                     {8*1,8*2,8*3}
+        }
+                    };
+                    System.out.println(arr[1][1][1]);
+                   }
+    }
+output:
+
+12
+
+
+
+q:4
+
+
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner sc=new Scanner(System.in);
+           
+        System.out.println("Enter No:");
+        int a=sc.nextInt();
+        try
+            {
+                int c=a/0;
+             System.out.println("Ans1:"+c);
+            }
+        catch(Exception ex)
+            {
+           System.out.println(ex.getMessage());
+                int c=a/2;
+         System.out.println("Ans2:"+c);               
+            }
+        
+        System.out.println("Hellow....");
+    }
+}
+output:
+
+
+Enter No:
+5
+/ by zero
+Ans2:2
+Hellow....
+
+q:5
+
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{         
+try
+{
+int a=10;
+int b=2;
+int c=a/b;
+System.out.println("c is : " + c);
+} 
+catch(ArithmeticException ex)
+{
+System.out.println("Divide by zeroooo error");
+}
+finally
+{
+System.out.println("After Catch Block");
+}
+}  
+ }
+
+output:
+c is : 5
+After Catch Block
+
+q:6
+
+
+import java.util.Scanner;
+class Main
+{
+static int meth()
+{         
+try
+{
+return 1;
+}
+    catch(Exception ex)
+    {
+        return 2;
+    }
+    finally
+    {
+        return 3;
+    }
+}
+    public static void main(String args[])
+    {
+        int ans=meth();
+        System.out.println(ans);
+    }
+}
+
+output:
+3
+
+
+
+
+Q:7
+
+
+import java.util.Scanner;
+class Main
+{
+
+    public static void main(String args[])
+    {
+        try{
+           int age=25;
+            if (age>=120)
+            {
+                throw new Exception("Invalid Age");
+            }
+            else
+            {
+                System.out.println("Valid ageeeeee");
+            }
+        }
+        catch(Exception ex)
+            {
+               System.out.println(ex.getMessage());  
+            }
+}}
+
+output:
+
+Valid ageeeeee
+
+
+
+Q:8  ascii value finder
+
+import java.util.Scanner;
+class Main
+{
+
+    public static void main(String args[])
+    {
+      char c='A';
+        System.out.println(c-'0');
+        c='a';
+         System.out.println(c-'0');
+        c='1';
+        System.out.println(c-'0');
+        c='A';
+         System.out.println(c-'B');
+        c='a';
+          System.out.println(c-'C');
+
+    }
+}
+
+output:
+17
+49
+1
+-1
+30
