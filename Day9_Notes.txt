@@ -1,0 +1,382 @@
+1.
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+
+class Emp
+  {
+    int eno,sal;
+    String ename;
+    void input(int e,int s,String na)
+    {
+      eno=e;
+      sal=s;
+      ename=na;
+    }
+    void display()
+  {
+  System.out.println("Emp no:"+eno);
+  System.out.println("Emp sal:"+sal);
+System.out.println("Emp name:"+ename);
+  }
+  }
+  
+ class Main {
+    public static void main(String[] args)
+     {
+   Emp e=new Emp();
+    System.out.println(e);
+
+   Emp e1=new Emp();
+    System.out.println(e1);
+
+    }
+}
+
+output:
+
+Emp@1dbd16a6
+Emp@7ad041f3
+
+
+2.
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+
+class Emp
+  {
+    int empno=1001;
+    String ename="XYZ";
+  }
+
+ class Main {
+    public static void main(String[] args)
+     {
+  
+    System.out.println(new Emp().empno);
+
+    System.out.println(new Emp().ename);
+    System.out.println(new Emp());
+    System.out.println(new Emp());
+    }
+}
+
+Output:
+1001
+XYZ
+Emp@1dbd16a6
+Emp@7ad041f3
+
+
+3.
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+
+class Emp
+  {
+    int empno=1001;
+    String ename="XYZ";
+  }
+
+ class Main {
+    public static void main(String[] args)
+     {
+  Emp e=new Emp();
+       System.out.println(e);
+       System.out.println(e.empno);
+       System.out.println(e.ename);
+       System.out.println(e);
+
+    System.out.println(new Emp().empno);
+
+    System.out.println(new Emp().ename);
+    System.out.println(new Emp());
+    System.out.println(new Emp());
+    }
+}
+
+Output:
+
+Emp@1dbd16a6
+1001
+XYZ
+Emp@1dbd16a6
+1001
+XYZ
+Emp@7ad041f3
+Emp@251a69d7
+
+
+4.
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+
+class Emp
+  {
+    int empno;
+    String ename;
+    public Emp()
+    {
+     System.out.println("From Default Constructor");
+    }
+    public Emp(int empno,String ename)
+    {
+      this.empno=empno;
+      this.ename=ename;
+    }
+    void display()
+    {
+      System.out.println(empno);
+      System.out.println(ename);
+    }
+  }
+
+ class Main {
+    public static void main(String[] args)
+     {
+  Emp e=new Emp();
+     e=new Emp(1001,"hello");
+     e.display();
+
+
+     }
+}
+
+Output:
+
+From Default Constructor
+1001
+hello
+
+
+5.
+
+import java.util.*;
+
+
+ class Main {
+  static int i=100;
+ static void meth()
+  {
+    System.out.println("i is:"+i);
+  }
+  static
+  {
+    System.out.println("Static block");
+  }
+    public static void main(String[] args)
+     {
+ 
+      meth();
+
+     }
+}
+
+Output:
+
+Static block
+i is:100
+
+
+6.
+
+import java.util.*;
+
+
+ class Main {
+  static int i;
+    public static void main(String[] args)
+     {
+ 
+     System.out.println("Default i value:"+i);
+
+     }
+}
+
+Output:
+
+Default i value:0
+
+7.
+
+import java.util.*;
+
+class Emp
+  {
+    String ename;
+      int eno;
+    public Emp()
+    {
+      this(1001,"Mohana");
+     System.out.println("From Default Constructor");
+    }
+    public Emp(int eno,String ename)
+    { 
+      this(200000);
+       System.out.println("Emp No:"+ eno);
+      System.out.println("Emp Name:"+ ename);
+     
+    }
+    public Emp(int sal)
+    {
+       System.out.println("Salary:"+sal);
+    }
+  }
+
+ class Main {
+    public static void main(String[] args)
+     {
+  Emp e=new Emp();
+    
+
+     }
+}
+
+Output:
+
+Salary:200000
+Emp No:1001
+Emp Name:Mohana
+From Default Constructor
+
+
+8.
+
+import java.util.*;
+
+class ATM
+{
+static int p;
+public ATM()
+{ 
+System.out.print("Welcome Ur Name .... "); 
+}
+
+public ATM(int p)
+{ 
+ this.p=p; 
+}
+
+
+public ATM(int Amt,char T)
+{
+if(T=='W')
+{
+this.p=this.p-Amt;
+System.out.println("You have Withdrawn : " + Amt + " Rs/-");
+}
+else if(T=='D')
+{
+this.p=this.p+Amt;
+System.out.println("You have Deposited: " + Amt + " Rs/-");
+}
+}
+public ATM(char T)
+{
+System.out.println("Balance Amount is : " + this.p);
+}
+}
+
+class AtmConstructor
+{
+static ATM d;
+static int n,P=0;
+
+static void options()
+{
+System.out.println("\n\t Select One Option : \n\t 1. Deposit \n\t 2. Withdraw  \n\t 3. Balance \n\t 4. Quit");
+Scanner sc=new Scanner(System.in);
+n=sc.nextInt();
+
+if(n==1)
+{
+System.out.print("\nEnter Amount to Deposit  :  ");
+P=sc.nextInt();
+d=new ATM(P,'D');
+options();
+}
+else if(n==2)
+{
+System.out.print("\nEnter Amount to Withdraw : ");
+P=sc.nextInt();
+d=new ATM(P,'W');
+options();
+}
+
+else if(n==3)
+{
+d=new ATM('B');
+options();
+}
+
+else if(n==4)
+{
+System.exit(0);
+}
+}
+
+public static void main(String args[])
+{
+ATM d;
+Scanner sc=new Scanner(System.in);
+
+d=new ATM();
+
+System.out.print("\nEnter Principle Amount  : ");
+P=sc.nextInt();
+d=new ATM(P);
+
+options();
+}
+}
+
+
+
+9.
+
+import java.util.*;
+
+class Emp
+  {
+    String ename;
+      int sal;
+    public Emp(String ename,int sal)
+    {
+      this.ename=ename;
+       this.sal=sal;
+    
+    }
+    public Emp(Emp obj)
+    { 
+      ename="Mr."+obj.ename;
+      sal=obj.sal+5000;
+     
+    }
+    void showData()
+    {
+      System.out.println("Emp name:"+ename);
+       System.out.println("Salary:"+sal);
+    }
+  }
+
+public class Main {
+    public static void main(String[] args)
+     {
+  Emp e1=new Emp("Ajay",150000);
+    e1.showData();
+
+     Emp e2=new Emp(e1);
+    e2.showData();
+
+     }
+}
+
+Output:
+
+Emp name:Ajay
+Salary:150000
+Emp name:Mr.Ajay
+Salary:155000
