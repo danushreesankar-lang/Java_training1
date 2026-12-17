@@ -1,0 +1,290 @@
+//Abstract class
+
+1.
+import java.util.*;
+
+abstract class Emp{
+  void display()
+  {
+    System.out.println("From method");
+  }
+}
+class Manager extends Emp
+{}
+  class Main
+  {
+  public static void main (String[] args)
+    {
+      Manager e=new Manager();
+      e.display();
+    }
+  }
+
+Output:
+
+From method
+
+
+
+//Final class
+
+2.
+import java.util.*;
+
+final class Emp{
+  void display()
+  {
+    System.out.println("From method");
+  }
+}
+class Manager //extends Emp
+{}
+  class Main
+  {
+  public static void main (String[] args)
+    {
+      Emp e=new Emp();
+      e.display();
+    }
+  }
+
+Output:
+
+From method
+
+
+
+//Singleton class
+
+3.
+  class Emp
+  {
+    private static Emp e=new Emp();
+    public static Emp getReference()
+    {
+       System.out.println("Reference:"+e);
+      return e;
+    }
+    public static void method(String dept)
+     {
+       System.out.println("Method for singleton-Dept:"+dept);
+     }
+  }
+
+  public class main
+  {
+ public static void main(String args[])
+ {
+  Emp e=Emp.getReference();
+  e.method("Sales Dept");
+
+  Emp e1=Emp.getReference();
+  e1.method("Purchase Dept");
+ }
+  }
+
+Output:
+
+Reference:Emp@1dbd16a6
+Method for singleton-Dept:Sales Dept
+Reference:Emp@1dbd16a6
+Method for singleton-Dept:Purchase Dept
+
+
+
+// Nested class
+
+4.
+  class Dept
+  {
+    private class stu
+    {
+      public void print()
+      {
+       System.out.println("Student details");
+      }
+    }
+    void display_stu()
+    {
+      stu s=new stu();
+      s.print();
+    }
+  }
+  public class main
+  {
+     public static void main(String args[]){
+     Dept d=new Dept();
+     d.display_stu();
+     }
+  }
+
+Output:
+
+Student details
+
+
+
+5.
+
+  import java.util.Scanner;
+
+  class Dept
+  {
+    private static String msg="Static msg";
+    private String msg1="Non Static and Static msg";
+
+     public static class Manager
+    {
+      public void printMessage()
+      {
+       System.out.println(msg+"from message");
+      }
+    }
+    public class Emp
+    {
+      public void display()
+      {
+        System.out.println(msg+"from Emp");
+        System.out.println(msg1+"from Emp");
+      }
+    }
+  }
+ 
+class main
+  {
+     public static void main(String args[])
+     {
+     Dept.Manager m=new Dept.Manager();
+     m.printMessage();
+
+     Dept d= new Dept();
+     Dept.Emp e=d.new Emp();
+     e.display();
+     }
+  }
+
+
+
+6.
+
+class A{
+  
+  int def1=100;
+  private int pri1=100;
+  protected int pro1=100;
+  public int pub1=100;
+  void displayA()
+  {
+
+ System.out.println("Default:"+def1);
+ //System.out.println(" private:"+pri1);
+ System.out.println("protected:"+pro1);
+ System.out.println("public:"+pub1);
+  }
+  }
+class B extends A
+{
+  void displayB()
+{
+  A obj=new A();
+System.out.println("Default:"+def1);
+ //System.out.println(" private:"+pri1);
+ System.out.println("protected:"+pro1);
+ System.out.println("public:"+pub1);
+  }
+  }
+class C
+{
+  void displayC()
+  {
+    A objc=new A();
+ System.out.println("Default:"+obja.def1);
+ //System.out.println(" private:"+obja.pri1);
+ System.out.println("protected:"+obja.pro1);
+ System.out.println("public:"+obja.pub1);
+  }
+  }
+class E extends D
+{
+  void displayE()
+{
+
+System.out.println("Default:"+def2);
+ //System.out.println(" private:"+pri2);
+ //System.out.println("protected:"+pro2);
+ System.out.println("public:"+pub2);
+  }
+}
+class F
+{
+  void displayF()
+  {
+    D objd=new D();
+ System.out.println("Default:"+obja.def2);
+ //System.out.println(" private:"+obja.pri2);
+ //System.out.println("protected:"+obja.pro2);
+ //System.out.println("public:"+obja.pub2);
+  }
+  }
+  class Main
+{
+public static void main (String[] args) 
+{
+   System.out.println("---------A Class---------");
+      A a=new A();
+      a.displayA();
+System.out.println("---------B Class---------");
+      B b=new B();
+      b.displayB();
+System.out.println("---------C Class---------");
+       C c=new C();
+      c.displayC();
+System.out.println("---------E Class---------");
+       E e=new E();
+      e.displayE();
+System.out.println("---------F Class---------");
+      F f=new F();
+      f.displayF();
+}
+}
+    
+  
+
+
+7.
+
+class Student{
+  private String name;
+  private int age;
+  public String getName()
+  {
+    return name;
+  }
+  public void setName(String name){
+    this.name=name;
+  }
+  public int getAge(){
+    return age;
+}
+  public void setAge(int age){
+  
+this.age=age;
+  }
+}
+class Main{
+ public static void main(String args[])
+
+ {
+  Student s=new Student();
+  s.setName("Rohit");
+  s.setAge(19);
+System.out.println("Nmae is:"+s.getName());
+System.out.println("Age is:"+s.getAge());
+ }
+}
+
+Output:
+
+
+Nmae is:Rohit
+Age is:19
